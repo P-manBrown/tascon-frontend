@@ -1,6 +1,6 @@
 ---
 name: doc-gardening
-description: `ARCHITECTURE.md`・`docs/decisions/`・`.claude/plans/`・`.claude/tech-debt/`の記述が実装・実際の状態から乖離（陳腐化）していないかを検知し、修正案を提示するスキル。「ドキュメントの陳腐化をチェックして」「doc-gardeningを実行して」等の指示があった場合に使用する。
+description: `ARCHITECTURE.md`・`docs/decisions/`・`docs/design/plans/`・`docs/tech-debt/`の記述が実装・実際の状態から乖離（陳腐化）していないかを検知し、修正案を提示するスキル。「ドキュメントの陳腐化をチェックして」「doc-gardeningを実行して」等の指示があった場合に使用する。
 ---
 
 # doc-gardening
@@ -11,10 +11,10 @@ description: `ARCHITECTURE.md`・`docs/decisions/`・`.claude/plans/`・`.claude
 
 各対象について、記述内容が実コード・実際の状態と矛盾していないかを検出する。対象がディレクトリの場合は配下の全ファイルを確認する。基準ファイルは、その対象が何を記述すべきかを把握するために参照する。
 
-- `ARCHITECTURE.md`（基準: `.claude/rules/architecture-md-maintenance.md`）
-- `docs/decisions/`（基準: `.claude/rules/decisions-maintenance.md`）
-- `.claude/plans/`（基準: `.claude/rules/plans-maintenance.md`）
-- `.claude/tech-debt/`（基準: `.claude/rules/tech-debt-maintenance.md`）
+- `ARCHITECTURE.md`（基準: `.claude/rules/shared/architecture-md-maintenance.md`）
+- `docs/decisions/`（基準: `.claude/rules/shared/decisions-maintenance.md`）
+- `docs/design/plans/`（基準: `.claude/rules/shared/plans-maintenance.md`）
+- `docs/tech-debt/`（基準: `.claude/rules/shared/tech-debt-maintenance.md`）
 
 ## 手順
 
@@ -23,7 +23,7 @@ description: `ARCHITECTURE.md`・`docs/decisions/`・`.claude/plans/`・`.claude
 
 ## 変更範囲
 
-- 変更してよい対象: `ARCHITECTURE.md`・`docs/decisions/`・`.claude/plans/`配下のファイル内容修正、`tech-debt-tracker` skill経由での`.claude/tech-debt/`への記録・状態更新
+- 変更してよい対象: `ARCHITECTURE.md`・`docs/decisions/`・`docs/design/plans/`配下のファイル内容修正、`tech-debt-tracker` skill経由での`docs/tech-debt/`への記録・状態更新
 - 変更してはいけない対象: 実装コード。不整合の原因がコード側にあってもコードは修正せず、ドキュメント側の追従、またはコードとドキュメントのどちらを直すべきかの提案に留める。コード側修正が必要と判断した場合は自律的に進めず、提案として報告する
 
 ## 完了条件
