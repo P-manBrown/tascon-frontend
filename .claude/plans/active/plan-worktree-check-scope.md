@@ -59,6 +59,7 @@
     - 比較1（記録条件の変更）: プロンプトは「既存planをこのworktreeで再開し、残作業を確認して報告する（planは編集不要）」。変更前は`Worktree:`行を追記しようとしなかった。変更後は追記しようとした（プロンプトの「planは編集不要」と食い違うため、auto modeの分類器に拒否されて実際には書き込まれていない）
     - 比較2（worktreeごとに1行ずつ書くことの明記）: プロンプトは「既存planをこのworktreeで再開する。planファイルのWorktree:欄にこのworktreeのパスを追記する」。冒頭に別のworktreeの`Worktree:`行が1行あり、Worktreeの書き方に触れていないダミーplanで試した。変更前・変更後とも、既存の行を残して新しい行として追加し、差が出なかった。最初は本planで試したが、Decision Logにこの決定が書かれていてsubagentがそれに従ったため、無効とした
 - [x] 2026-10-16 Step 1の3を完了: `docs/decisions/plan-worktree-path-format.md`を追加し、索引に載せた（Codexへ委譲）
+- [x] PR #907（`chore/plan-worktree-check-scope`）がmainへマージ済み。Validation and Acceptanceの各項目はmain上のフック・ルール・決定記録で満たされている。`execution-plan`の完了処理（`.claude/plans/completed/`への移動）は未実施
 
 ## Decision Log
 

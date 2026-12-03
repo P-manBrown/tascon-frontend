@@ -77,6 +77,7 @@ Worktree: /home/node/tascon-frontend/.claude/worktrees/agent-afad560b446293ddb
 - [x] planのユーザー承認（2026-10-18）
 - [x] Step 1: オーナーによる共有解除（`feat/cancel-task-group-share`、63124a12。レビュー指摘の修正: 70866f57、77ea1308。ユーザー確認後の修正: ac05cd80、5e7bea34、99cd5459）
 - [x] Step 2: 共有相手による共有解除（`feat/leave-shared-task-group`、81e8b1ee。レビュー指摘の修正: 4d295a6f、d67a0031。ユーザー確認後の修正: 83b6e4d2、271cd47d）
+- [x] Step 1・2のPRはマージ済み（Step 1: #910、Step 2: #911）。上のコミットIDはスカッシュ前のブランチ上のもの
 - [ ] 実機での動作確認（代表ケース。ユーザーの最終確認タスクで実施）
 
 ## Decision Log

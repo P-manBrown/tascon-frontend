@@ -1,7 +1,7 @@
 # 型・Lint・未使用コード・マークアップ・ビルドの確かめはPRごとのCIでジョブを分けて並列に実行する
 
 - **Status:** Accepted
-- **Verification Status:** Unverified
+- **Verification Status:** Verified
 - **Date:** 2026-11-19
 - **Related Files:** .github/workflows/static-checks.yml, .github/actions/setup/action.yml
 
