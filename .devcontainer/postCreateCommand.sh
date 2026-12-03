@@ -27,6 +27,8 @@ repo_root="$(git rev-parse --show-toplevel)"
 set -e
 sudo git config --system --add safe.directory "${repo_root:-${PWD}}"
 git config --local core.editor 'zed --wait'
+# Stop git-spice from adding the stack navigation comment to pull requests.
+git config --local spice.submit.navigationComment false
 
 echo 'Setting up GitHub CLI...'
 # ~/.config/gh is a named volume; Docker creates its mount point owned by root.
