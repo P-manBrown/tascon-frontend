@@ -36,8 +36,8 @@
 ## Progress
 
 - [x] Task 1: ワークフロー・composite action・決定記録・索引の追加を実装し、ブランチ`ci/add-static-checks-workflow`にpushした（PR #946）。build（superpowers-build）はレビューとgap analysisの承認後にpublishまで完了している
-- [ ] PR #946のレビュー・マージ
-- [ ] 後続作業（run の外。Task 1 Step 16の一覧）: PR上の5ジョブの実際の表示名と結果の確認とPR本文の更新、x64 runnerでの`yarn install --immutable`の確認、決定記録の`Verification Status`を`Verified`に変えること
+- [x] PR #946のレビュー・マージ（2026-11-19にsquashマージ済み）
+- [x] 後続作業（run の外。Task 1 Step 16の一覧）: PR #946上で5ジョブ（`tsc --noEmit`・`biome`・`knip`・`markuplint`・`next build`）がすべて成功したことを確認した。各ジョブはx64 runnerで`yarn install --immutable`を含む準備手順を通っている。決定記録の`Verification Status`を`Verified`に変えた
 - [ ] マージ後、このplanを`.claude/plans/completed/`へ移動する（`execution-plan`スキルの完了処理）
 - 下のStepsはbuildの実行手順を残したもの。チェックボックスはbuildが実行した記録で、再実行する場合は新しく作る
 
